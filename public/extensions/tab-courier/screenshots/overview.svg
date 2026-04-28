@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Tab Courier overview">
+  <rect width="1200" height="750" fill="#F6F8FB"/>
+  <rect x="86" y="72" width="1028" height="606" rx="24" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="2"/>
+  <rect x="132" y="126" width="280" height="496" rx="18" fill="#F0F4F7"/>
+  <rect x="164" y="162" width="145" height="18" rx="9" fill="#171B21"/>
+  <rect x="164" y="216" width="196" height="58" rx="14" fill="#FFFFFF" stroke="#C4CED8"/>
+  <rect x="184" y="238" width="86" height="12" rx="6" fill="#2563EB"/>
+  <rect x="164" y="294" width="196" height="58" rx="14" fill="#FFFFFF"/>
+  <rect x="184" y="316" width="122" height="12" rx="6" fill="#687382"/>
+  <rect x="164" y="372" width="196" height="58" rx="14" fill="#FFFFFF"/>
+  <rect x="184" y="394" width="104" height="12" rx="6" fill="#687382"/>
+  <rect x="476" y="142" width="528" height="80" rx="18" fill="#EAF0FF"/>
+  <rect x="508" y="172" width="206" height="18" rx="9" fill="#2563EB"/>
+  <rect x="476" y="258" width="528" height="80" rx="18" fill="#F0F4F7"/>
+  <rect x="508" y="288" width="268" height="18" rx="9" fill="#687382"/>
+  <rect x="476" y="374" width="528" height="80" rx="18" fill="#DFF7F3"/>
+  <rect x="508" y="404" width="230" height="18" rx="9" fill="#0F766E"/>
+  <rect x="476" y="490" width="528" height="80" rx="18" fill="#F0F4F7"/>
+  <rect x="508" y="520" width="310" height="18" rx="9" fill="#687382"/>
+</svg>
