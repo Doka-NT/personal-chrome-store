@@ -19,9 +19,9 @@ const messages = {
     heroTitle: 'Личная витрина Chrome-расширений без лишнего шума.',
     heroCopy:
       'Каталог показывает, что делает расширение, где лежит исходный код и как установить сборку через Developer Mode.',
-    extensionsAvailable: 'расширения в демо-каталоге',
+    extensionsAvailable: 'расширения в каталоге',
     sampleNotice:
-      'Это демонстрационные карточки для проверки интерфейса. Замени их на реальные репозитории и assets перед публикацией.',
+      'Демо-карточки помечены badge Demo. Реальные расширения ведут на свои репозитории и releases.',
     searchLabel: 'Поиск расширений',
     searchPlaceholder: 'Поиск по названию, описанию или GitHub repo',
     resultsCount: 'Найдено: {count}',
@@ -52,9 +52,9 @@ const messages = {
     heroTitle: 'A personal Chrome extension store without the noise.',
     heroCopy:
       'The catalog explains what each extension does, where the source lives, and how to install a build through Developer Mode.',
-    extensionsAvailable: 'extensions in the demo catalog',
+    extensionsAvailable: 'extensions in the catalog',
     sampleNotice:
-      'These are sample cards for validating the interface. Replace them with real repositories and assets before publishing.',
+      'Sample cards are marked with a Demo badge. Real extensions link to their repositories and releases.',
     searchLabel: 'Search extensions',
     searchPlaceholder: 'Search by name, description, or GitHub repo',
     resultsCount: 'Results: {count}',
@@ -85,9 +85,9 @@ const messages = {
     heroTitle: '一个清爽的个人 Chrome 扩展商店。',
     heroCopy:
       '目录会说明每个扩展的用途、源码位置，以及如何通过开发者模式安装构建版本。',
-    extensionsAvailable: '个演示扩展',
+    extensionsAvailable: '个扩展',
     sampleNotice:
-      '这些是用于验证界面的演示卡片。发布前请替换为真实仓库和资源文件。',
+      '演示卡片带有 Demo 标记。真实扩展会链接到各自的仓库和 releases。',
     searchLabel: '搜索扩展',
     searchPlaceholder: '按名称、描述或 GitHub 仓库搜索',
     resultsCount: '结果：{count}',
