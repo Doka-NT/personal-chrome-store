@@ -20,8 +20,7 @@ const messages = {
     heroCopy:
       'Каталог показывает, что делает расширение, где лежит исходный код и как установить сборку через Developer Mode.',
     extensionsAvailable: 'расширения в каталоге',
-    sampleNotice:
-      'Демо-карточки помечены badge Demo. Реальные расширения ведут на свои репозитории и releases.',
+    sampleNotice: 'В каталоге оставлены только реальные расширения с исходниками и release-сборками.',
     searchLabel: 'Поиск расширений',
     searchPlaceholder: 'Поиск по названию, описанию или GitHub repo',
     resultsCount: 'Найдено: {count}',
@@ -53,8 +52,7 @@ const messages = {
     heroCopy:
       'The catalog explains what each extension does, where the source lives, and how to install a build through Developer Mode.',
     extensionsAvailable: 'extensions in the catalog',
-    sampleNotice:
-      'Sample cards are marked with a Demo badge. Real extensions link to their repositories and releases.',
+    sampleNotice: 'The catalog now lists only real extensions with source repositories and release builds.',
     searchLabel: 'Search extensions',
     searchPlaceholder: 'Search by name, description, or GitHub repo',
     resultsCount: 'Results: {count}',
@@ -86,8 +84,7 @@ const messages = {
     heroCopy:
       '目录会说明每个扩展的用途、源码位置，以及如何通过开发者模式安装构建版本。',
     extensionsAvailable: '个扩展',
-    sampleNotice:
-      '演示卡片带有 Demo 标记。真实扩展会链接到各自的仓库和 releases。',
+    sampleNotice: '目录现在只保留带有源码仓库和 release 构建的真实扩展。',
     searchLabel: '搜索扩展',
     searchPlaceholder: '按名称、描述或 GitHub 仓库搜索',
     resultsCount: '结果：{count}',
